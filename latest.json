@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "hardware": "1.0.0",
-  "version": "0.5.15",
+  "version": "0.5.16",
   "images": {
     "inline": {
-      "file": "v0.5.15/BattBridge-0.5.15-hw1.0.0-inline-ota.bin",
+      "file": "v0.5.16/BattBridge-0.5.16-hw1.0.0-inline-ota.bin",
       "bytes": 1052672,
-      "sha256": "310ef2442020215142184d682bb9f92fb0905d6fcb4b0a0acfe45a260cd9bdfc"
+      "sha256": "7da7b61b1bacd6bc998d371676ee9352cfb7a5df15bcaeb502996ea7a7962e2e"
     },
     "listen": {
-      "file": "v0.5.15/BattBridge-0.5.15-hw1.0.0-listen-ota.bin",
+      "file": "v0.5.16/BattBridge-0.5.16-hw1.0.0-listen-ota.bin",
       "bytes": 987136,
-      "sha256": "6f885de52615e791bde11fec6b50c7ac7d0cdd09dcae3d4dd6f9d68d2d06cb7d"
+      "sha256": "c306bd25e913078ccb51e3fce31f439622c809b2ddebd93795271b52139f2922"
     }
   }
 }
