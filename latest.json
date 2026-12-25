@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "hardware": "1.0.0",
+  "version": "0.5.6",
+  "images": {
+    "inline": {
+      "file": "v0.5.6/BattBridge-0.5.6-hw1.0.0-inline-ota.bin",
+      "bytes": 987136,
+      "sha256": "27791a30426ccb2dfe7cb8ec03e2c4716be539462e57b4be7c5aa1a7767f06aa"
+    },
+    "listen": {
+      "file": "v0.5.6/BattBridge-0.5.6-hw1.0.0-listen-ota.bin",
+      "bytes": 987136,
+      "sha256": "9e420beafbf11704a1301e1cbdc7111650f99bcd24c7f37fc9f4e45a8a8ea319"
+    }
+  }
+}
