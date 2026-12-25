@@ -15,6 +15,8 @@ Use the local board interface on HTTPS port 8443. The browser needs access to bo
 
 **An inline update interrupts CAN forwarding and can interrupt power.** Schedule a maintenance window. Stay on site with stable power and a recovery plan before confirming.
 
+Starting with a board **already running 0.5.10**, a healthy inline bridge continues forwarding while the board writes and verifies the signed upload. Switching images and restarting still interrupt the link. An older version may stop before receiving the file, including during the upgrade to 0.5.10. Inline 0.5.10 requires the v1.0.0 N8R2 module's working 2 MiB quad PSRAM.
+
 1. Sign in and open **Firmware**. Compare the installed version with the latest compatible release.
 2. Choose **Download and upgrade**. The browser checks the file and its signature. To keep a local copy without installing, choose **Save file**.
 3. Review the version and warning. **Upgrade and restart** sends the verified file to your board.
